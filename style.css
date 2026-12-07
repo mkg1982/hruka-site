@@ -1,0 +1,27 @@
+:root{--bg:#fff8f3;--card:#ffffff;--ink:#3b2a2a;--muted:#7a6666;--accent:#d9798a;--accent2:#f4c9d0;--line:#f0dcd9}
+@media (prefers-color-scheme:dark){:root{--bg:#231a1b;--card:#2e2223;--ink:#f6e9e6;--muted:#c3aaa8;--accent:#eb93a2;--accent2:#4a2f33;--line:#4a3638}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Georgia,"Times New Roman",serif}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+.bar{max-width:960px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.logo{font-size:1.3rem;font-weight:bold;color:var(--ink);text-decoration:none}
+nav a{margin-left:18px;color:var(--muted);text-decoration:none;padding-bottom:3px;border-bottom:2px solid transparent}
+nav a:hover,nav a.active{color:var(--ink);border-color:var(--accent)}
+.hero{max-width:960px;margin:0 auto;padding:64px 20px 40px;text-align:center}
+.hero .pig{font-size:5rem;line-height:1}
+h1{font-size:2.4rem;line-height:1.2;margin:.4em 0}
+h2{font-size:1.6rem;margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--muted);max-width:640px;margin:0 auto}
+main{max-width:760px;margin:0 auto;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:24px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.card h3{margin:.2em 0 .3em;font-size:1.15rem}
+.card p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.55}
+.btn{display:inline-block;margin-top:24px;background:var(--accent);color:#fff;padding:12px 24px;border-radius:999px;text-decoration:none}
+.timeline{border-left:3px solid var(--accent2);margin:28px 0;padding-left:22px}
+.timeline .item{position:relative;margin-bottom:28px}
+.timeline .item::before{content:"";position:absolute;left:-30px;top:9px;width:13px;height:13px;border-radius:50%;background:var(--accent)}
+.year{font-weight:bold;color:var(--accent)}
+.note{background:var(--accent2);border-radius:12px;padding:14px 18px;font-size:.95rem}
+footer{text-align:center;color:var(--muted);font-size:.9rem;padding:40px 20px;border-top:1px solid var(--line);margin-top:40px}
